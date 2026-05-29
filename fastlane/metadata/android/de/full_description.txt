@@ -19,7 +19,7 @@ Der Privacy Friendly Password Generator speichert weder ein generiertes Kennwort
 3. Keine Werbung
 Darüber hinaus unterscheidet sich der Privacy Friendly Password Generator von vielen anderen Anwendungen dadurch, dass er vollständig auf Werbung verzichtet. Die Ankündigung kann die Aktionen eines Benutzers verfolgen. Zudem könnte die Akkulaufzeit verkürzt oder mobile Daten genutzt werden.
 
-Sie erreichen uns über
-Bluesky - @secusoresearch.bsky.social https://bsky.app/profile/secusoresearch.bsky.social
-Mastodon – @SECUSO_Research@bawü.social https://xn--baw-joa.social/@SECUSO_Research/
-Stellenangebote - https://secuso.aifb.kit.edu/english/Job_Offers.php
+Kontaktieren Sie uns gerne über:
+BlueSky - https://bsky.app/profile/secusoresearch.bsky.social
+Mastodon - @SECUSO_Research@bawü.social https://xn--baw-joa.social/@SECUSO_Research/
+Offene Stellen - https://secuso.aifb.kit.edu/83.php
